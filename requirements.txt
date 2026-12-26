@@ -1,0 +1,9 @@
+ultralytics>=8.0.221
+scikit-image>=0.19
+numpy
+PyYAML
+# Only needed by scripts/prepare_dataset.py to read the source videos
+tensorflow
+tensorflow-datasets
+# Tests
+pytest
